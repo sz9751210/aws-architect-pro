@@ -1,0 +1,5 @@
+{
+  "name": "AWS Network Atlas",
+  "description": "A hierarchical visualization tool for multi-account AWS network topology, featuring CIDR planning and overlap detection.",
+  "requestFramePermissions": []
+}
